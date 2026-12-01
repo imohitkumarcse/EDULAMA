@@ -1,8 +1,8 @@
-﻿{
+{
   "rewrites": [
     {
-      "source": "/api/(.*)",
-      "destination": "https://airfare-under-rise-first.trycloudflare.com/api/$1"
+      "source": "/api/:path*",
+      "destination": "https://airfare-under-rise-first.trycloudflare.com/api/:path*"
     }
   ]
 }
