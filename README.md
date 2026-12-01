@@ -163,3 +163,11 @@ This is a tested **local development foundation**, not a certified production de
 Source architecture: `docs/ARCHITECTURE.md`. Actual verification: `docs/VERIFICATION.md`. Screenshots contain clearly named QA fixtures created only for testing; the application seeds no fake student data.
 
 Third-party licensing notes, including PyMuPDF AGPL considerations: `docs/THIRD_PARTY.md`.
+
+## 🚀 Live Demo
+
+**Try EduLlama:** https://edulama-phi.vercel.app
+
+EduLlama is an AI-powered study assistant designed to help students learn, organize study materials, generate quizzes, and interact with AI.
+
+> Note: The live demo's backend and AI inference currently run on a locally hosted system, which must remain online for backend features to work.
