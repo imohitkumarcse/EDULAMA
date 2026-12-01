@@ -1,4 +1,74 @@
-# EduLlama — AI Study Assistant
+# 🦙 EduLlama — AI Study Assistant
+
+<p align="center">
+  <strong>Your AI-powered personal study companion.</strong><br>
+  Learn smarter. Organize better. Achieve more.
+</p>
+
+<p align="center">
+  <a href="https://edulama-phi.vercel.app">
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Launch_EduLlama-16a34a?style=for-the-badge" alt="Live Demo">
+  </a>
+  <a href="https://github.com/imohitkumarcse/EDULAMA">
+    <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-TypeScript-blue?logo=react" alt="React">
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Ollama-Local_AI-black" alt="Ollama">
+  <img src="https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite" alt="SQLite">
+</p>
+
+---
+
+## ✨ About the Project
+
+EduLlama is an AI-powered study assistant built to make learning more organized, interactive and accessible.
+
+It combines a personalized AI tutor, PDF-based learning, intelligent quizzes and study management in one platform.
+
+### 🌟 Key Features
+
+| Feature | Description |
+|---|---|
+| 🤖 AI Tutor | Ask questions and learn through AI-powered conversations |
+| 📚 PDF Assistant | Upload documents, ask questions and generate summaries |
+| 🧠 Smart Quizzes | Generate MCQs, attempt quizzes and review results |
+| 📅 Study Planner | Organize study sessions, tasks and revisions |
+| 📝 Smart Notes | Create, search and save learning notes |
+| 🔐 User Accounts | Individual accounts and protected user data |
+
+## 🚀 Live Demo
+
+### [Open EduLlama →](https://edulama-phi.vercel.app)
+
+> **Deployment note:** The frontend is hosted on Vercel. The current backend, database and local AI inference run on the project owner's computer through Cloudflare Tunnel. Backend-dependent features require that system to remain online. This is a demonstration deployment, not an always-on cloud deployment.
+
+## 🧰 Technology Stack
+
+- **Frontend:** React, TypeScript, Vite
+- **Backend:** Python, FastAPI
+- **Database:** SQLite
+- **AI inference:** Ollama
+- **Document retrieval:** ChromaDB, Sentence Transformers
+- **Authentication:** Argon2id, HttpOnly session cookies
+- **Deployment:** Vercel, Cloudflare Tunnel
+
+## 🗺️ Project Navigation
+
+- [Features](#-key-features)
+- [Technology Stack](#-technology-stack)
+- [Installation](#windows-powershell--install)
+- [Run Locally](#run--two-powershell-terminals)
+- [Environment Variables](#environment-variables)
+- [Testing](#verify)
+- [Academic Evaluation](#academic-evaluation)
+- [Scope and Remaining Work](#scope-and-remaining-work)
+
+---
+# EduLlama â€” AI Study Assistant
 
 A local-first college learning platform: React/TypeScript frontend, FastAPI backend, SQLite persistence, Ollama inference, and local PDF retrieval. **No paid or hosted AI inference/embedding APIs.** No trained model weights are bundled.
 
@@ -13,14 +83,14 @@ A local-first college learning platform: React/TypeScript frontend, FastAPI back
 - Structured MCQ generation, four-option validation, saved quizzes, server-side scoring and incorrect-answer review.
 - API/ownership tests, browser test results and measured-response evaluation tooling.
 
-AI-dependent features require local runtime/model setup. PDF text extraction, accounts, tasks and notes work without Ollama. Missing embeddings produce `text_ready`, **not** an “indexed successfully” message. Missing Ollama produces an explicit error, never a fabricated answer.
+AI-dependent features require local runtime/model setup. PDF text extraction, accounts, tasks and notes work without Ollama. Missing embeddings produce `text_ready`, **not** an â€œindexed successfullyâ€ message. Missing Ollama produces an explicit error, never a fabricated answer.
 
 ## Requirements
 - Windows PowerShell, Python 3.12 or 3.13, Node.js 22+ and npm.
 - Ollama for generation; a compatible Llama-family model you are licensed to use.
 - Enough disk/RAM for model files. CPU embeddings work; LLM performance depends strongly on your hardware. Begin with a small model for development.
 
-## Windows PowerShell — install
+## Windows PowerShell â€” install
 Extract the project, then run from the project root:
 
 ```powershell
@@ -85,7 +155,7 @@ ollama list
 
 The default configured model is `edullama`; until installed, generation stays unavailable. The app does not silently fall back to another model.
 
-## Run — two PowerShell terminals
+## Run â€” two PowerShell terminals
 
 Backend:
 
@@ -164,7 +234,7 @@ Source architecture: `docs/ARCHITECTURE.md`. Actual verification: `docs/VERIFICA
 
 Third-party licensing notes, including PyMuPDF AGPL considerations: `docs/THIRD_PARTY.md`.
 
-## 🚀 Live Demo
+## ðŸš€ Live Demo
 
 **Try EduLlama:** https://edulama-phi.vercel.app
 
