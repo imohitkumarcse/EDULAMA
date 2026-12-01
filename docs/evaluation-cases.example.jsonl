@@ -1,0 +1,2 @@
+{"id":"python-001","question":"Explain a recursion base case with a small Python example.","subject":"Python","reference_answer":"A base case stops recursion; the recursive branch makes progress toward it."}
+{"id":"dbms-001","question":"Explain the difference between atomicity and isolation in ACID transactions.","subject":"DBMS","reference_answer":"Atomicity is all-or-nothing execution; isolation concerns concurrent transactions."}

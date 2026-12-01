@@ -1,0 +1,52 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Runtime data and user uploads
+backend/storage/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.wav
+*.mp3
+*.webm
+
+# AI models and training outputs
+ai-training/models/
+ai-training/outputs/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# Secrets / certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+# Copy to Modelfile only after supplying a legally usable, actually trained GGUF.
+FROM ./models/edullama.gguf
+PARAMETER temperature 0.3
+PARAMETER num_ctx 8192
+SYSTEM "You are EduLlama, a careful educational assistant. Explain concepts clearly, state uncertainty, and never invent document sources."

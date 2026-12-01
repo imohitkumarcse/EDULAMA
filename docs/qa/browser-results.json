@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "name": "Registration and protected dashboard",
+      "result": "PASS"
+    },
+    {
+      "name": "Planner create, edit and complete",
+      "result": "PASS"
+    },
+    {
+      "name": "Notes create, search and read",
+      "result": "PASS"
+    },
+    {
+      "name": "PDF upload with honest processing status",
+      "result": "PASS"
+    },
+    {
+      "name": "Unavailable AI produces an error, not a saved response",
+      "result": "PASS"
+    },
+    {
+      "name": "Quiz unavailable error",
+      "result": "PASS"
+    },
+    {
+      "name": "Summary unavailable error",
+      "result": "PASS"
+    },
+    {
+      "name": "Saved theme preference",
+      "result": "PASS"
+    },
+    {
+      "name": "Mobile navigation",
+      "result": "PASS"
+    },
+    {
+      "name": "Logout and login",
+      "result": "PASS"
+    },
+    {
+      "name": "All route captures: desktop 1440px and mobile 390px; no horizontal overflow",
+      "result": "PASS"
+    }
+  ],
+  "browserErrors": []
+}
